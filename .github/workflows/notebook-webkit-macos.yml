@@ -45,7 +45,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: libre-ai/project-governance
-          ref: fb4a20fa7b0cd0eef76b59c55e22d6e73817bcd7
+          ref: 9e4057134888ab08408b68e9f4efa887c6589ce9
           path: tooling
           persist-credentials: false
       - name: Test macOS installer boundaries
